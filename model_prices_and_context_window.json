@@ -1076,6 +1076,7 @@
     "supports_native_structured_output": true,
     "supports_output_config": true,
     "supports_pdf_input": true,
+    "supports_per_turn_effort": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
@@ -1431,6 +1432,7 @@
     "supports_adaptive_thinking": true,
     "supports_anthropic_compaction": true,
     "supports_assistant_prefill": false,
+    "supports_between_tools_thinking": true,
     "supports_computer_use": true,
     "supports_forced_tool_use": false,
     "supports_function_calling": true,
@@ -4074,6 +4076,7 @@
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "successor_model": "gemini/gemini-4-live",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -4108,6 +4111,7 @@
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "successor_model": "gemini/gemini-4-live",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -4837,6 +4841,7 @@
     "max_tokens": 4096,
     "mode": "chat",
     "output_cost_per_token": 4e-06,
+    "source": "https://developers.openai.com/api/docs/deprecations",
     "successor_model": "gpt-6.1-terra",
     "supports_prompt_caching": true,
     "supports_system_messages": true,
@@ -6077,6 +6082,7 @@
     "max_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1e-05,
+    "source": "https://developers.openai.com/api/docs/deprecations",
     "successor_model": "gpt-5.2-chat-latest",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -8235,8 +8241,10 @@
     "cache_creation_input_token_cost": 6.25e-06,
     "cache_creation_input_token_cost_above_12hr": 1e-05,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 2e-05,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_batches": 1.25e-05,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 1e-05,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 4e-05,
+    "cache_creation_input_token_cost_above_12hr_batches": 6.25e-06,
     "cache_creation_input_token_cost_above_12hr_flex": 5e-06,
     "cache_creation_input_token_cost_above_12hr_priority": 2e-05,
     "cache_creation_input_token_cost_above_272k_tokens": 1.25e-05,
@@ -8874,6 +8882,8 @@
   "gpt-6-cyber": {
     "cache_creation_input_token_cost": 2.5e-05,
     "cache_creation_input_token_cost_above_12hr": 5e-05,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.0001,
+    "cache_creation_input_token_cost_above_272k_tokens": 5e-05,
     "cache_read_input_token_cost": 2e-06,
     "cache_read_input_token_cost_above_272k_tokens": 4e-06,
     "input_cost_per_token": 2e-05,
